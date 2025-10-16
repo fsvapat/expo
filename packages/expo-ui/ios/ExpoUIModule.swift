@@ -24,6 +24,7 @@ public final class ExpoUIModule: Module {
     View(ExpoUI.ContextMenuPreview.self)
     View(ExpoUI.ContextMenuContent.self)
     View(FormView.self)
+    View(FSBottomTabsView.self)
     View(GaugeView.self)
     View(GroupView.self)
     View(HStackView.self)

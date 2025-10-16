@@ -29,4 +29,5 @@ export * from './SecureField';
 export * from './Namespace';
 export * from './GlassEffectContainer';
 export * from './Shapes';
+export * from './FSBottomTabs';
 //# sourceMappingURL=index.d.ts.map
